@@ -1,0 +1,3 @@
+.MuiDataGrid-cell:focus-within{
+    border: none;
+}
